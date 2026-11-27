@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forest data · Aadim Foundation</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,700&family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F6F5F0;color:#1B1B18}
+a{color:#0D4A37}a:hover{color:#06291F}
+.dm{transition:opacity .15s}
+.dm:hover{stroke:#EE5B38 !important;stroke-width:2.6 !important;opacity:.85}
+.pill{font:inherit;font-weight:600;font-size:14px;padding:8px 16px;border-radius:999px;border:1px solid #0D4A37;background:#FFFFFF;color:#0D4A37;cursor:pointer}
+.pill:hover{background:#0D4A37;color:#FFFFFF}
+.tabb{font:inherit;font-weight:600;font-size:13px;padding:6px 14px;border-radius:999px;border:1px solid #D9D6C9;background:#FFFFFF;color:#14261F;cursor:pointer}
+.tabb.on{background:#1A8A4A;border-color:#1A8A4A;color:#FFFFFF}
+.rowb{display:grid;grid-template-columns:28px 1fr 70px;gap:12px;align-items:center;width:100%;background:none;border:0;padding:8px 6px;border-radius:10px;cursor:pointer;font:inherit;text-align:left}
+.rowb:hover{background:#E6F6EA}
+.sel{width:100%;padding:12px 14px;border:1px solid #D9D6C9;border-radius:12px;font:inherit;font-size:15px;background:#FFFFFF;color:#14261F}
+.sel:focus{outline:none;border-color:#0D4A37}
+.fact-btn{background:transparent;color:#FFFFFF;border:2px solid rgba(255,255,255,.6);border-radius:999px;padding:6px 14px;font:inherit;font-weight:600;font-size:13px;cursor:pointer}
+.fact-btn:hover{background:#FFFFFF;color:#0D4A37}
+@media (max-width:900px){.exgrid{grid-template-columns:1fr !important}}
+</style>
+<style>
+.dd{position:relative;display:inline-block}
+.dd-menu{display:none;position:absolute;top:100%;left:-28px;padding-top:14px;z-index:50}
+.dd:hover .dd-menu,.dd:focus-within .dd-menu{display:block}
+.dd-card{background:#FFFFFF;border-radius:14px;box-shadow:0 12px 36px rgba(13,74,55,.16);padding:26px 30px 24px;min-width:230px;box-sizing:border-box}
+.dd-label{margin:0 0 14px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#EE5B38}
+.dd-card a{display:block;padding:8px 0;font-size:18px;color:#0D4A37;text-decoration:none;white-space:nowrap}
+.dd-card a:hover{color:#1A8A4A}
+.dd-caret{display:inline-block;margin-left:6px;width:0;height:0;border-left:4px solid transparent;border-right:4px solid transparent;border-top:5px solid #1A8A4A;vertical-align:middle}
+</style>
+
+</head>
+<body>
+<div id="app"></div><template id="tpl">
+<div style="width:100%;box-sizing:border-box;font-family:Inter,'Noto Sans Devanagari',sans-serif;font-size:16px;line-height:1.55;background:#F6F5F0;color:#1B1B18">
+
+<style>
+.dd{position:relative;display:inline-block}
+.dd-menu{display:none;position:absolute;top:100%;left:-28px;padding-top:14px;z-index:50}
+.dd:hover .dd-menu,.dd:focus-within .dd-menu{display:block}
+.dd-card{background:#FFFFFF;border-radius:14px;box-shadow:0 12px 36px rgba(13,74,55,.16);padding:26px 30px 24px;min-width:230px;box-sizing:border-box}
+.dd-label{margin:0 0 14px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#EE5B38}
+.dd-card a{display:block;padding:8px 0;font-size:18px;color:#0D4A37;text-decoration:none;white-space:nowrap}
+.dd-card a:hover{color:#1A8A4A}
+.dd-caret{display:inline-block;margin-left:6px;width:0;height:0;border-left:4px solid transparent;border-right:4px solid transparent;border-top:5px solid #1A8A4A;vertical-align:middle}
+</style><header style="max-width:1200px;margin:0 auto;padding:24px;box-sizing:border-box;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px"><a href="index.html" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#1B1B18;font-family:Fraunces,serif;font-size:22px"><img src="assets/031dee92830eac042b4b1f09e8997b25.png" alt="" width="34" height="40" style="height:40px;width:auto;display:block"><span>Aadim <span style="font-family:'Noto Sans Devanagari',sans-serif;font-size:16px;color:#5E5E56">आदिम</span></span></a><div style="display:flex;flex-wrap:wrap;align-items:center;gap:22px"><nav style="display:flex;flex-wrap:wrap;align-items:center;gap:22px;font-size:15px"><a href="donate.html" style="background:#EE5B38;color:#FFFFFF;padding:9px 18px;border-radius:999px;text-decoration:none;font-weight:600">Donate</a><a href="about.html" style="color:#1B1B18;text-decoration:none;font-weight:400">About</a><div class="dd"><a href="themes.html" style="color:#1B1B18;text-decoration:none;font-weight:400">Themes<span class="dd-caret"></span></a><div class="dd-menu"><div class="dd-card"><p class="dd-label">Themes</p><a href="theme-forest-protection.html">Forest Protection</a><a href="theme-livelihoods.html">Livelihoods</a><a href="theme-governance.html">Governance</a><a href="theme-technology.html">Technology</a></div></div></div><a class="navl" href="team.html" style="color:#1B1B18;text-decoration:none;font-weight:400">Team</a><div class="dd"><a href="resources.html" style="color:#1B1B18;text-decoration:none;font-weight:700">Resources<span class="dd-caret"></span></a><div class="dd-menu"><div class="dd-card"><p class="dd-label">Resources</p><a href="forest-data.html">Forest data</a></div></div></div><a href="events.html" style="color:#1B1B18;text-decoration:none;font-weight:400">Events</a><a href="walk-with-us.html" style="color:#1B1B18;text-decoration:none">Walk with us</a></nav><div style="display:inline-flex;gap:6px;font-size:14px"><span style="padding:7px 14px;border-radius:999px;background:#0D4A37;color:#FFFFFF">English</span><span title="Marathi version coming soon" style="padding:7px 14px;border-radius:999px;border:1px solid #0D4A37;color:#0D4A37;font-family:'Noto Sans Devanagari',sans-serif">मराठी</span></div></div></header>
+
+<section style="max-width:1120px;margin:0 auto;padding:40px 24px 28px;box-sizing:border-box">
+  <p style="margin:0 0 14px;display:inline-block;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#5E5E56;background:none;padding:0">Know your district</p>
+  <h1 style="margin:0 0 16px;font-family:Fraunces,serif;font-weight:700;font-size:clamp(34px,4.6vw,52px);line-height:1.08;letter-spacing:-.01em;color:#0D4A37">Population &amp; <span style="color:#1A8A4A">forest cover</span> explorer</h1>
+  <p style="margin:0;max-width:640px;color:#4A4A44;font-size:17px">Pick a district and a taluka to see how many people live there, how much of it is forest, and how the forest is changing. You can also click any district on the map.</p>
+</section>
+
+
+
+<section class="exgrid" style="max-width:1120px;margin:0 auto;padding:0 24px 40px;box-sizing:border-box;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:start">
+
+  <div style="background:#FFFFFF;border:1px solid #D9D6C9;border-radius:12px;padding:26px;box-sizing:border-box;box-shadow:none">
+    <h3 style="margin:0 0 16px;font-family:Fraunces,serif;font-weight:700;font-size:22px;color:#0D4A37">Find a place</h3>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-bottom:22px">
+      <div>
+        <label for="dist" style="display:block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#5E5E56;margin-bottom:6px">District</label>
+        <select id="dist" class="sel" value="{{ dist }}" onChange="{{ onDist }}">
+          <template data-for="distOpts" data-as="o">
+            <option value="{{ o.v }}">{{ o.label }}</option>
+          </template>
+        </select>
+      </div>
+      <div>
+        <label for="tal" style="display:block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#5E5E56;margin-bottom:6px">Block / Taluka</label>
+        <select id="tal" class="sel" value="{{ tal }}" onChange="{{ onTal }}" disabled="{{ noDist }}">
+          <template data-for="talOpts" data-as="o">
+            <option value="{{ o.v }}">{{ o.label }}</option>
+          </template>
+        </select>
+      </div>
+    </div>
+
+    <template data-if="noDist">
+      <div style="border:2px dashed #D9D6C9;border-radius:14px;padding:36px 20px;text-align:center;color:#5E5E56">
+        <p style="margin:0;font-size:16px">Select a district, or click one on the map, to see its population and forest cover.</p>
+      </div>
+    </template>
+
+    <template data-if="hasRes">
+      <p style="margin:0;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#5E5E56">{{ res.kicker }}</p>
+      <h2 style="margin:4px 0 14px;font-family:Fraunces,serif;font-weight:700;font-size:30px;line-height:1.15;color:#0D4A37">{{ res.title }}</h2>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px">
+        <div style="background:#F6F5F0;border:1px solid #E2EBE3;border-radius:10px;padding:14px 8px;text-align:center"><p style="margin:0;font-family:Fraunces,serif;font-weight:700;font-size:22px;line-height:1.15;color:#0D4A37">{{ res.total }}</p><p style="margin:4px 0 0;font-size:12px;color:#5E5E56">Total population</p></div>
+        <div style="background:#F6F5F0;border:1px solid #E2EBE3;border-radius:10px;padding:14px 8px;text-align:center"><p style="margin:0;font-family:Fraunces,serif;font-weight:700;font-size:22px;line-height:1.15;color:#0D4A37">{{ res.tribal }}</p><p style="margin:4px 0 0;font-size:12px;color:#5E5E56">Tribal (ST)</p></div>
+        <div style="background:#F6F5F0;border:1px solid #E2EBE3;border-radius:10px;padding:14px 8px;text-align:center"><p style="margin:0;font-family:Fraunces,serif;font-weight:700;font-size:22px;line-height:1.15;color:#0D4A37">{{ res.pctTxt }}</p><p style="margin:4px 0 0;font-size:12px;color:#5E5E56">ST share</p></div>
+      </div>
+      <div style="margin-top:18px">
+        <div style="display:flex;justify-content:space-between;font-size:13px;font-weight:600;margin-bottom:6px"><span>Scheduled Tribe share</span><span>{{ res.pctTxt }}</span></div>
+        <div style="height:14px;border-radius:99px;background:#E6F6EA;overflow:hidden"><i style="display:block;height:100%;width:{{ res.pctW }};background:#1A8A4A;border-radius:99px"></i></div>
+      </div>
+      <template data-if="hasScope">
+        <p style="margin:14px 0 0;font-size:13px;color:#5E5E56">{{ res.scope }}</p>
+      </template>
+
+      <template data-if="hasForest">
+        <div style="margin-top:20px;background:#F6F5F0;border:1px solid #D9D6C9;border-radius:10px;padding:18px;box-sizing:border-box">
+          <h4 style="margin:0 0 12px;font-family:Fraunces,serif;font-weight:700;font-size:18px;color:#0D4A37">Forest cover</h4>
+          <p style="margin:0 0 12px;font-size:13px;color:#5E5E56">{{ f.combinedNote }}</p>
+          <div style="display:flex;align-items:center;gap:16px;margin-bottom:14px;flex-wrap:wrap">
+            <div style="{{ f.ringStyle }}"><span style="width:72px;height:72px;border-radius:50%;background:#E6F6EA;display:grid;place-items:center;font-family:Fraunces,serif;font-weight:700;font-size:18px;color:#0D4A37">{{ f.pTxt }}</span></div>
+            <div>
+              <p style="margin:0;font-family:Fraunces,serif;font-weight:700;font-size:26px;line-height:1.1;color:#0D4A37">{{ f.cover }}</p>
+              <p style="margin:2px 0 6px;font-size:13px;color:#5E5E56">forest cover of {{ f.ga }}</p>
+              <span style="display:inline-block;font-size:12px;font-weight:700;padding:3px 10px;border-radius:99px;background:#FFFFFF;border:1.5px solid #0D4A37;color:#0D4A37">{{ f.cls }}</span>
+            </div>
+          </div>
+          <div style="display:flex;height:14px;border-radius:99px;overflow:hidden;background:#FFFFFF;gap:2px;margin-bottom:10px">
+            <i style="display:block;height:100%;width:{{ f.wVdf }};background:#0D4A37"></i>
+            <i style="display:block;height:100%;width:{{ f.wMdf }};background:#1A8A4A"></i>
+            <i style="display:block;height:100%;width:{{ f.wOpen }};background:#9FD8A8"></i>
+          </div>
+          <div style="display:grid;gap:4px;font-size:14px;margin-bottom:10px">
+            <div style="display:flex;justify-content:space-between"><span>Very dense</span><b style="color:#0D4A37">{{ f.vdf }}</b></div>
+            <div style="display:flex;justify-content:space-between"><span>Moderately dense</span><b style="color:#0D4A37">{{ f.mdf }}</b></div>
+            <div style="display:flex;justify-content:space-between"><span>Open forest</span><b style="color:#0D4A37">{{ f.open }}</b></div>
+          </div>
+          <div style="display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-top:1px dashed rgba(13,74,55,.3);font-size:14px"><span>Change vs 2019 assessment</span><b style="color:{{ f.changeColor }}">{{ f.change }}</b></div>
+          <div style="display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-top:1px dashed rgba(13,74,55,.3);font-size:14px"><span>Scrub</span><b style="color:#0D4A37">{{ f.scrub }}</b></div>
+          <template data-if="f.hasMangrove">
+            <div style="display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-top:1px dashed rgba(13,74,55,.3);font-size:14px"><span>Mangrove</span><b style="color:#0D4A37">{{ f.mangrove }}</b></div>
+          </template>
+          <template data-if="f.hasLegal">
+            <div style="display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-top:1px dashed rgba(13,74,55,.3);font-size:14px"><span>Legally notified forest</span><b style="color:#0D4A37">{{ f.legalTotal }}</b></div>
+            <p style="margin:0 0 6px;font-size:12px;color:#5E5E56">{{ f.legalSub }}</p>
+          </template>
+          <p style="margin:10px 0 0;background:#FFFFFF;border-radius:12px;padding:12px 14px;font-size:14px">{{ f.insight }}</p>
+        </div>
+      </template>
+      <template data-if="noForest">
+        <p style="margin:20px 0 0;font-size:14px;color:#5E5E56">{{ f.msg }}</p>
+      </template>
+      <p style="margin:16px 0 0;font-size:12px;color:#5E5E56">{{ res.note }}</p>
+    </template>
+  </div>
+
+  <div>
+    <div style="background:#FFFFFF;border:1px solid #D9D6C9;border-radius:12px;padding:26px;box-sizing:border-box;box-shadow:none;margin-bottom:26px">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px">
+        <h3 style="margin:0;font-family:Fraunces,serif;font-weight:700;font-size:22px;color:#0D4A37">Map of Maharashtra</h3>
+        <template data-if="hasDist">
+          <button class="pill" onClick="{{ clearDist }}">Clear selection</button>
+        </template>
+      </div>
+      <svg viewBox="0 0 780 642" role="img" aria-label="Map of Maharashtra districts. Click a district to see its population and forest cover." style="width:100%;height:auto;display:block;background:#F6F5F0;border-radius:10px">
+        <dc-for data-for="maps" data-as="m">
+          <path class="dm" data-d="{{ m.d }}" fill="{{ m.fill }}" stroke="{{ m.stroke }}" stroke-width="{{ m.sw }}" stroke-linejoin="round" style="cursor:pointer" onClick="{{ m.pick }}"><title>{{ m.tip }}</title></path>
+        </dc-for>
+      </svg>
+      <div style="display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-top:12px;font-size:13px;color:#5E5E56"><span>Forest cover</span><span style="flex:0 1 160px;height:10px;border-radius:99px;background:linear-gradient(90deg,#E8F5E2,#0D4A37)"></span><span>low</span><span>to</span><span>high</span></div>
+      <p style="margin:10px 0 0;font-size:12px;color:#5E5E56">Tap a district on the map, or choose one on the left. District boundaries: Census 2011 (datameet/maps). Taluka outlines are not shown.</p>
+    </div>
+
+    
+  </div>
+</section>
+
+
+
+<p style="max-width:1120px;margin:0 auto;padding:0 24px 32px;box-sizing:border-box;color:#5E5E56;font-size:12px">Population: Census of India 2011 / TRTI reference figures (approximate; taluka figures are illustrative). Forest: India State of Forest Report 2021 (FSI) and Maharashtra Forest Department Annual Administration Report 2023-24. Thane and Palghar are reported together in ISFR 2021. Always cross-check with official sources before formal use.</p>
+
+<footer style="border-top:1px solid #D9D6C9;background:#FFFFFF">
+  <div style="max-width:1120px;margin:0 auto;padding:30px 24px;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:center;font-size:15px;color:#5E5E56">
+    <span>Aadim Foundation · आदिम फाउंडेशन · Raigad, Maharashtra · © 2026</span>
+    <nav style="display:flex;flex-wrap:wrap;gap:20px"><a href="donate.html" style="color:#5E5E56">Donate</a><a href="about.html" style="color:#5E5E56">About</a><a href="themes.html" style="color:#5E5E56">Themes</a><a href="resources.html" style="color:#5E5E56">Resources</a><a href="team.html" style="color:#5E5E56">Team</a><a href="events.html" style="color:#5E5E56">Events</a><a href="walk-with-us.html" style="color:#5E5E56">Walk with us</a></nav>
+  </div>
+</footer>
+
+</div>
+</template>
+<script src="js/forest-data.js"></script>
+</body>
+</html>
